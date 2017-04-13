@@ -25,4 +25,4 @@
 
 **Q:** <a name="noservice">I receive an error similar to the following, "`Error: unable to locate service for request (-2147483647)`", when attempting to invoke the VirusTotal DXL service</a>
 
->**A:** This typically occurs if the VirusTotal DXL service is not running.
+>**A:** This typically occurs if the [VirusTotal DXL Service](https://github.com/opendxl/opendxl-virustotal-service-python) is not running.
