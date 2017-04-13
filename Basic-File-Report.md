@@ -27,12 +27,12 @@ with DxlClient(config) as dxl_client:
         MessageUtils.dict_to_json(resp_dict, pretty_print=True))
 ```
 
-Once a connection is established to the DXL fabric, a _VirusTotalApiClient_ instance is
+Once a connection is established to the DXL fabric, a `VirusTotalApiClient` instance is
 created which will be used to invoke remote commands on the VirusTotal API DXL service.
 
-Next, the _file_report()_ method is invoked with the resource to report on (in this case, an MD5 hash).
+Next, the `file_report()` method is invoked with the resource to report on (in this case, an MD5 hash).
 
-The final step is to display the contents of the returned dictionary (_dict_) which contains the results of the
+The final step is to display the contents of the returned dictionary (`dict`) which contains the results of the
 file report.
 
 ### Output
