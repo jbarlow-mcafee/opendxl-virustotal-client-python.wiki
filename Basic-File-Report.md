@@ -1,6 +1,6 @@
 This sample invokes and displays the results of a VirusTotal "file report" via DXL.
 
-See [File Report Documentation](Service-Methods#file-report) for more details.
+See [File Report Documentation](https://github.com/opendxl/opendxl-virustotal-service-python/wiki/Service-Methods#file-report) for more details.
 
 The majority of the sample code is shown below:
 
