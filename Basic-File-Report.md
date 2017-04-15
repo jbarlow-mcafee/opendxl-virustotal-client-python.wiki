@@ -8,7 +8,6 @@ The majority of the sample code is shown below:
 
 ```python
 # Create the client
-# Create the client
 with DxlClient(config) as dxl_client:
 
     # Connect to the fabric
